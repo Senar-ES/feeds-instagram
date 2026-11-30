@@ -2,6 +2,14 @@
   "all_albums_url": "https://www.flickr.com/photos/faessenares/albums/",
   "albums": [
     {
+      "id": "72177720337302504",
+      "title": "SHM - PIÚMA",
+      "cover_url": "https://live.staticflickr.com/65535/55682306088_d1ddef6822.jpg",
+      "photo_count": 258,
+      "photos_file": "72177720337302504.json",
+      "album_url": "https://www.flickr.com/photos/200000316@N03/albums/72177720337302504/"
+    },
+    {
       "id": "72177720336970097",
       "title": "SENARTEC 2026",
       "cover_url": "https://live.staticflickr.com/65535/55659959867_8989e96d26.jpg",
@@ -16,14 +24,6 @@
       "photo_count": 203,
       "photos_file": "72177720337080629.json",
       "album_url": "https://www.flickr.com/photos/200000316@N03/albums/72177720337080629/"
-    },
-    {
-      "id": "72177720336930172",
-      "title": "SHM - IBIRAÇU",
-      "cover_url": "https://live.staticflickr.com/65535/55656118669_6a16b66746.jpg",
-      "photo_count": 172,
-      "photos_file": "72177720336930172.json",
-      "album_url": "https://www.flickr.com/photos/200000316@N03/albums/72177720336930172/"
     }
   ]
 }
